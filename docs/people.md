@@ -62,14 +62,16 @@ hide:
 
     ---
 
-    ![Theophilus Amaefuna](https://dummyimage.com/400x400/eee/aaa)
+    ![Theophilus Amaefuna](./assets/images/people/theophilus.jpg) 
+    <!-- 400x400 -->
 
     Computer Science & Engineering<br>
-    Predictive coding, NLP<br>
+    Predictive coding, NLP, Influence Function, Formal Methods, MDL-inspired Methods for LLMs<br>
     ikennaamaefuna [at] usf [dot] edu
 
+    [<img src="../assets/icons/website.svg" alt="Website" width="30" height="30">](https://theophilus-amaefuna.github.io/)
     [<img src="../assets/icons/github.svg" alt="GitHub" width="30" height="30">](https://github.com/ait360)
-    [<img src="../assets/icons/google-scholar.svg" alt="Google Scholar" width="30" height="30">](https://scholar.google.com/citations?hl=en&user=XI04vUMAAAAJ)
+    [<img src="../assets/icons/google-scholar.svg" alt="Google Scholar" width="30" height="30">](https://scholar.google.com/citations?user=xu6qXxUAAAAJ&hl=en)
     {: .card-socials }
 
 - **Shion Matsumoto**
